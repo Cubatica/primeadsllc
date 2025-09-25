@@ -1,0 +1,23 @@
+<svg width="200" height="60" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="200" height="60" rx="8" fill="#000023"/>
+
+  <!-- Icon/Symbol -->
+  <g transform="translate(10, 10)">
+    <!-- Target/Bullseye icon representing advertising -->
+    <circle cx="20" cy="20" r="18" fill="none" stroke="#FFB200" stroke-width="2"/>
+    <circle cx="20" cy="20" r="12" fill="none" stroke="#FFB200" stroke-width="2"/>
+    <circle cx="20" cy="20" r="6" fill="#FFB200"/>
+
+    <!-- Arrow pointing to target -->
+    <path d="M 35 8 L 28 15 L 30 13 L 26 17 L 28 15 Z" fill="#FFB200"/>
+  </g>
+
+  <!-- Text -->
+  <text x="55" y="28" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">
+    PRIME ADS
+  </text>
+  <text x="55" y="45" font-family="Arial, sans-serif" font-size="12" fill="#FFB200">
+    LLC
+  </text>
+</svg>

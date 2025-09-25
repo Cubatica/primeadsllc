@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Ads LLC</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+        .btn-outline-dark{
+            background: #000023;
+            color: white;
+            border-radius: 20px;
+            width: 150px;
+        }
+        .btn{
+            background: #FFB200;
+            border: #ffb200;
+            width: 100%;
+            font-size: 22px;
+            font-weight: 500;
+            margin-top: 10px;
+        }
+        .header-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 20px;
+        }
+
+        .background-pattern {
+            padding: 20px 0;
+            background: url('https://www.tailopez.com/medialib/1729612102.3aaa56c70bd9d9afa402103a2a478cdc.png');
+            background-size:cover;
+        }
+
+        .contact-section {
+            background-color: transparent;
+            padding: 40px;
+            border-radius: 8px;
+        }
+
+        .hero-image img {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        .btn-custom {
+            background-color: #ffc107;
+            border: none;
+            color: #fff;
+        }
+
+        .footer {
+            background-color: #000023;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        .footer a {
+            color: #ffc107;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            color: #fff;
+        }
+        #blue_text{
+            background: radial-gradient(93.64% 442% at 50% 50%, #0000FF 0%, #000023 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            color: transparent;
+        }
+        .response-field-checkboxes .subtemplate-wrapper label span abbr{
+            display:none;
+        }
+        .subtemplate-wrapper input[type=text], .subtemplate-wrapper select {
+            width: 100%;
+            border: 1px solid #dedede;
+            padding: 5px 10px;
+            line-height: 36px;
+            height: 36px;
+            color: black;
+        }
+
+        @media only screen and (min-width: 991px) {
+            .vertical-center {
+                display: block;
+                margin-top: auto;
+                margin-bottom: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="background-pattern">
+        <div class="container contact-section">
+            <div class="header-section">
+                <img src="assets/images/prime-ads-logo.svg" alt="Prime Ads LLC Logo" height="50">
+                <button class="btn-outline-dark" onclick="document.getElementById('contact-form').scrollIntoView({ behavior: 'smooth' });">Contact Us</button>
+            </div>
+
+            <div class="row mt-5" id="first_row">
+                <div class="col-md-6 hero-image">
+                    <img src="assets/images/advertising-illustration.svg" alt="Digital Advertising">
+                </div>
+                <div class="col-md-6 vertical-center">
+                    <h2>Elevate Your Impact <br><span class="text-primary" id="blue_text">with Prime Ads LLC</span></h2>
+                    <p>Harness the potential of strategic media buying to propel your business forward with data-driven advertising solutions.</p>
+                </div>
+            </div>
+
+            <div class="row mt-5" id="second_row">
+                <div class="col-md-6 vertical-center">
+                    <h3>Let's Connect <br><span class="text-primary" id="blue_text">with Prime Ads</span></h3>
+                    <p>Our team is ready to transform your advertising strategy. Whether you're looking for comprehensive campaign management, need strategic guidance, or want to explore your marketing potential, we're here to deliver results. Complete the form and let's begin crafting your success story.</p>
+                </div>
+                <div class="col-md-6">
+                    <form id="contact-form">
+                        <div class="mb-3">
+                            <label for="fullName" class="form-label">Full Name <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" id="fullName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email <span class="text-danger">*</span></label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="phone" class="form-label">Phone Number</label>
+                            <input type="tel" class="form-control" id="phone">
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="consent">
+                            <label class="form-check-label" for="consent">
+                                By checking this box, I consent to receive marketing emails, SMS messages, and phone calls from Prime Ads LLC about our advertising services, promotional campaigns, and industry updates. I understand that I can unsubscribe from emails by clicking the link in the footer, opt out of SMS by texting STOP, and request removal from the call list at any time. Message and data rates may apply. Your privacy is important to us, and we'll handle your information in accordance with our privacy policy.
+                            </label>
+                        </div>
+                        <button type="submit" class="btn">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="container">
+            <p>Prime Ads LLC | 8 The Green, Suite B, Dover, DE 19901</p>
+            <p>&copy; 2024 Prime Ads LLC. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
